@@ -1,0 +1,14 @@
+/* .sales-hero{display:flex;gap:18px;align-items:center;background:#fff;padding:14px;border-radius:10px;box-shadow:0 8px 30px rgba(12,13,27,0.04)} .sales-hero .left{flex:1}.sales-hero .right{flex:1} @media(max-width:900px){.sales-hero{flex-direction:column}} */
+.sales-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.chart-box {
+  margin-bottom: 40px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
